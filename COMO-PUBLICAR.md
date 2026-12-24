@@ -1,16 +1,23 @@
-# 🎬 Benjamín al Rescate · Una superproducción navideña
+# 🚀 Benjamín al Rescate · Misión Espacial de Navidad
 
-Juego navideño de cine en un solo archivo (`index.html`): Benjamín, un niño que ama el cine, filma cómo salva la Navidad en 6 capítulos: el trineo roto, los astronautas, el Partido del Siglo, las mansiones y los Toro Turbo, la entrega de regalos al hospital y a los niños de la calle, el viaje a la Luna y la Gala donde gana la Estatuilla Dorada.
+El trineo de Papá Noel se rompió y Benjamín, astronauta, lanza cápsulas de regalo desde el espacio para los niños del hospital y de la calle. La gravedad de los planetas curva cada tiro: hay que pensar.
 
 - **En línea:** https://tfc-netizen.github.io/benjamin-al-rescate/
-- **Datos:** proyecto Firebase propio `benjamin-al-rescate`, colección `directores`.
+- **20 misiones** en 4 mundos: la Tierra, la Luna, Marte y el Planeta Caramelo, y el Agujero Negro.
+- **Con amigos:** salas de 2 a 6 jugadores con un código de 4 letras; carrera de 4 misiones con podio.
+- **Datos:** proyecto Firebase `benjamin-al-rescate`, colecciones `astronautas` (perfiles) y `salas` (carreras).
 
 ## Reglas de Firestore
-`firebase deploy --only firestore:rules --project benjamin-al-rescate` (desde una carpeta con `firebase.json` que apunte a `firestore.rules`),
-o pega `firestore.rules` en Firebase Console → benjamin-al-rescate → Firestore Database → Reglas.
+Desde una carpeta con `firebase.json` que apunte a `firestore.rules`:
+`firebase deploy --only firestore:rules --project benjamin-al-rescate`
 
 ## Personalizar
-En `CONFIG`, al inicio del `<script>`: `NOMBRE` (quién ve el mensaje final), `MENSAJE_FINAL` y `FIRMA`.
+En `CONFIG`, al inicio del `<script>` de `index.html`: `NOMBRE`, `MENSAJE_FINAL` y `FIRMA`.
+
+## Cambiar o crear niveles (carpeta `fuente/`)
+1. Edita `fuente/levels_src.js`.
+2. `cd fuente && node design.js`: simula miles de tiros, comprueba que cada nivel se puede ganar y coloca las estrellas.
+3. `python3 build.py`: genera de nuevo `index.html`.
 
 ## Actualizar la página
 ```
