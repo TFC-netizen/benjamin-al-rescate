@@ -1,0 +1,21 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 🎬 Benjamin al Rescate
+    match /directores/{id} {
+      allow read: if true;
+      allow create, update: if id.matches('^[a-z0-9-]{2,24}$')
+        && request.resource.data.key == id
+        && request.resource.data.name is string
+        && request.resource.data.name.size() >= 2
+        && request.resource.data.name.size() <= 16
+        && request.resource.data.upd is number
+        && request.resource.data.unlocked is number
+        && request.resource.data.unlocked >= 1
+        && request.resource.data.unlocked <= 6
+        && request.resource.data.keys().size() <= 25;
+      allow delete: if false;
+    }
+    match /{document=**} { allow read, write: if false; }
+  }
+}
