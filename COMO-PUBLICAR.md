@@ -1,6 +1,6 @@
 # 🎬 Benjamín al Rescate · Una superproducción navideña
 
-Juego navideño de cine en un solo archivo (`index.html`): fusiona mansiones, supercoches, cohetes, trineos y leyendas del fútbol para rodar 5 películas, y luego protagoniza las escenas de acción y comedia del estreno.
+Juego navideño de cine en un solo archivo (`index.html`): Benjamín, un niño que ama el cine, filma cómo salva la Navidad en 6 capítulos: el trineo roto, los astronautas, el Partido del Siglo, las mansiones y los Toro Turbo, la entrega de regalos al hospital y a los niños de la calle, el viaje a la Luna y la Gala donde gana la Estatuilla Dorada.
 
 - **En línea:** https://tfc-netizen.github.io/benjamin-al-rescate/
 - **Datos:** proyecto Firebase propio `benjamin-al-rescate`, colección `directores`.
